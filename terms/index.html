@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' 'self' file:; img-src 'self' data: file:; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Terms of Use · Sabeely</title><link rel="stylesheet" href="../assets/site.css"></head><body><section class="page" id="en/terms" lang="en" dir="ltr" data-title="Terms of Use">
+      <a class="skip" href="#en/terms/content">Skip to content</a>
+      <header id="en/terms/top" tabindex="-1">
+        <a class="brand" href="../support/index.html"><img class="app-icon" src="../assets/icon.png" alt=""><bdi>Sabeely</bdi></a>
+        <nav aria-label="Sabeely"><a href="../support/index.html">Support</a><a href="../privacy/index.html">Privacy Policy</a><a href="index.html" aria-current="page">Terms of Use</a></nav>
+        <nav class="languages" dir="ltr" aria-label="Language"><a href="index.html" lang="en" hreflang="en" aria-label="English" aria-current="page">EN</a><a href="../ru/terms/index.html" lang="ru" hreflang="ru" aria-label="Русский">RU</a><a href="../ar/terms/index.html" lang="ar" hreflang="ar" aria-label="العربية">عربي</a></nav>
+      </header>
+      <main id="en/terms/content" tabindex="-1">
+        <div class="hero policy"><div><h1>Terms of Use</h1><p>Last updated 23 December 2026</p></div></div>
+        <div class="columns"><article><p>1. <strong>What Sabeely is.</strong> A planner for your days, goals, kitchen, sleep and prayer, provided as it is. We do our best to keep it working well, but we can&#x27;t promise it&#x27;s free of mistakes or always available.</p><p>2. <strong>Your data.</strong> The planner and Kitchen can sync through iCloud. This version stores nights and naps locally on this iPhone. Earlier cloud copies may remain. Exports from Profile → Privacy and data can include sleep records. Keep exported files private and choose where you save them carefully.</p><p>3. <strong>Prayer times</strong> are calculated from astronomical formulas and your settings. Please check them with your local mosque.</p><p>4. <strong>Sleep, naps and insights</strong> summarize your records and may include estimates. For medical advice, consult a healthcare professional.</p><p>5. <strong>Alarms and reminders</strong> depend on your iPhone&#x27;s settings (notifications, Focus, silent mode). Don&#x27;t rely on Sabeely alone for anything critical.</p><p>6. <strong>Sharing.</strong> When you share the Kitchen or your planner, the people you invite can see and change what you share. Invite only people you trust. You can stop sharing at any time.</p><p>7. <strong>Use it fairly.</strong> Don&#x27;t use Sabeely to break the law or to harm anyone.</p><p>8. <strong>Changes.</strong> We may update these terms. The new version will be on this page with a new date.</p><p>9. <strong>Kitchen.</strong> Review imported and generated recipes, portions and allergens before cooking. Check current prices and availability with the store.</p><p>10. Apple&#x27;s standard App Store terms also apply.</p></article>
+          <aside><div class="guide"><h2>Take a guided tour</h2><p>Open Profile → Help and about → Guided tour to walk through the planner on your iPhone.</p></div>
+          <p class="status">Telegram support is currently unavailable.</p></aside>
+        </div>
+      </main>
+      <footer><bdi dir="ltr">© 2026 Ali Obeid</bdi><a href="#en/terms/top">Back to top <span aria-hidden="true">↑</span></a></footer>
+    </section><script>
+const pages = [...document.querySelectorAll('.page')];
+function render() {
+  const parts = location.hash.slice(1).split('/');
+  const here = pages.find(p => p.id === parts.slice(0,2).join('/')) || pages[0];
+  pages.forEach(p => p.hidden = p !== here);
+  document.documentElement.lang = here.lang;
+  document.documentElement.dir = here.dir;
+  document.title = here.dataset.title + ' · Sabeely';
+  const target = parts.length === 3 && document.getElementById(parts.join('/'));
+  (target || here.querySelector('header')).focus({preventScroll:true});
+  if(target) target.scrollIntoView(); else window.scrollTo(0,0);
+}
+window.addEventListener('hashchange', render);
+render();
+function normalize(text) {
+  return text.toLowerCase().replaceAll('ё','е').normalize('NFD').replace(/\p{M}/gu,'');
+}
+document.querySelectorAll('input[type=search]').forEach(input => {
+  const area = input.closest('main');
+  const rows = [...area.querySelectorAll('details')];
+  input.addEventListener('input', () => {
+    const words = normalize(input.value).trim().split(/\s+/);
+    rows.forEach(row => row.hidden = !words.every(w => normalize(row.textContent).includes(w)));
+    area.querySelector('.empty').hidden = rows.some(row => !row.hidden);
+  });
+});
+</script></body></html>

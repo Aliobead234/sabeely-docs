@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' 'self' file:; img-src 'self' data: file:; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>شروط الاستخدام · Sabeely</title><link rel="stylesheet" href="../../assets/site.css"></head><body><section class="page" id="ar/terms" lang="ar" dir="rtl" data-title="شروط الاستخدام">
+      <a class="skip" href="#ar/terms/content">انتقل إلى المحتوى</a>
+      <header id="ar/terms/top" tabindex="-1">
+        <a class="brand" href="../support/index.html"><img class="app-icon" src="../../assets/icon.png" alt=""><bdi>Sabeely</bdi></a>
+        <nav aria-label="Sabeely"><a href="../support/index.html">الدعم</a><a href="../privacy/index.html">الخصوصية</a><a href="index.html" aria-current="page">شروط الاستخدام</a></nav>
+        <nav class="languages" dir="ltr" aria-label="اللغة"><a href="../../terms/index.html" lang="en" hreflang="en" aria-label="English">EN</a><a href="../../ru/terms/index.html" lang="ru" hreflang="ru" aria-label="Русский">RU</a><a href="index.html" lang="ar" hreflang="ar" aria-label="العربية" aria-current="page">عربي</a></nav>
+      </header>
+      <main id="ar/terms/content" tabindex="-1">
+        <div class="hero policy"><div><h1>شروط الاستخدام</h1><p>آخر تحديث 23 ديسمبر 2026</p></div></div>
+        <div class="columns"><article><p>1. <strong>ما هو سبيلي.</strong> مخطِّط لأيامك وأهدافك ومطبخك ونومك وصلاتك، يُقدَّم كما هو. نبذل جهدنا ليعمل جيدًا، لكن لا يمكننا ضمان خلوّه من الأخطاء أو توفّره دائمًا.</p><p>2. <strong>بياناتك.</strong> يمكن مزامنة المخطّط والمطبخ عبر iCloud. يحفظ هذا الإصدار سجلات النوم والقيلولة محليًا على جهاز iPhone هذا. قد تبقى نسخ سابقة في iCloud. قد تتضمّن الملفات المصدّرة من «الملف الشخصي ← الخصوصية والبيانات» سجلات النوم. احفظها في مكان آمن.</p><p>3. <strong>مواقيت الصلاة</strong> تُحسب بمعادلات فلكية وحسب إعداداتك، فيُرجى التحقق منها مع مسجدك المحلي.</p><p>4. <strong>النوم والقيلولة والملاحظات</strong> تعتمد على سجلّاتك وقد تتضمّن تقديرات. استشر طبيبًا إذا كنت تحتاج إلى نصيحة طبية.</p><p>5. <strong>المنبّهات والتذكيرات</strong> تعتمد على إعدادات iPhone (الإشعارات، التركيز، الوضع الصامت). لا تعتمد على سبيلي وحده في أي أمر بالغ الأهمية.</p><p>6. <strong>المشاركة.</strong> عندما تشارك المطبخ أو مخطِّطك، يستطيع من تدعوهم رؤية ما تشاركه وتعديله. لا تدعُ إلا من تثق بهم، ويمكنك إيقاف المشاركة في أي وقت.</p><p>7. <strong>الاستخدام المنصف.</strong> لا تستخدم سبيلي لمخالفة القانون أو لإيذاء أحد.</p><p>8. <strong>التغييرات.</strong> قد نحدّث هذه الشروط، وستظهر النسخة الجديدة في هذه الصفحة بتاريخ جديد.</p><p>9. <strong>المطبخ.</strong> راجع الوصفات المستوردة والمولّدة والكميات ومسببات الحساسية قبل الطهي. تحقّق من الأسعار والتوافر لدى المتجر.</p><p>10. تسري أيضًا شروط متجر App Store القياسية من Apple.</p></article>
+          <aside><div class="guide"><h2>جولة في التطبيق</h2><p>افتح «الملف الشخصي» ثم «المساعدة وحول التطبيق» وابدأ الجولة التعريفية لتتعرّف على المخطّط على جهاز iPhone.</p></div>
+          <p class="status">الدعم عبر تيليجرام غير متاح حاليًا.</p></aside>
+        </div>
+      </main>
+      <footer><bdi dir="ltr">© 2026 Ali Obeid</bdi><a href="#ar/terms/top">إلى الأعلى <span aria-hidden="true">↑</span></a></footer>
+    </section><script>
+const pages = [...document.querySelectorAll('.page')];
+function render() {
+  const parts = location.hash.slice(1).split('/');
+  const here = pages.find(p => p.id === parts.slice(0,2).join('/')) || pages[0];
+  pages.forEach(p => p.hidden = p !== here);
+  document.documentElement.lang = here.lang;
+  document.documentElement.dir = here.dir;
+  document.title = here.dataset.title + ' · Sabeely';
+  const target = parts.length === 3 && document.getElementById(parts.join('/'));
+  (target || here.querySelector('header')).focus({preventScroll:true});
+  if(target) target.scrollIntoView(); else window.scrollTo(0,0);
+}
+window.addEventListener('hashchange', render);
+render();
+function normalize(text) {
+  return text.toLowerCase().replaceAll('ё','е').normalize('NFD').replace(/\p{M}/gu,'');
+}
+document.querySelectorAll('input[type=search]').forEach(input => {
+  const area = input.closest('main');
+  const rows = [...area.querySelectorAll('details')];
+  input.addEventListener('input', () => {
+    const words = normalize(input.value).trim().split(/\s+/);
+    rows.forEach(row => row.hidden = !words.every(w => normalize(row.textContent).includes(w)));
+    area.querySelector('.empty').hidden = rows.some(row => !row.hidden);
+  });
+});
+</script></body></html>

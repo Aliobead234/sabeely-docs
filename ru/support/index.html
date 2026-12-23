@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru" dir="ltr">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' 'self' file:; img-src 'self' data: file:; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Поддержка · Sabeely</title><link rel="stylesheet" href="../../assets/site.css"></head><body><section class="page" id="ru/support" lang="ru" dir="ltr" data-title="Поддержка">
+      <a class="skip" href="#ru/support/content">К содержанию</a>
+      <header id="ru/support/top" tabindex="-1">
+        <a class="brand" href="index.html"><img class="app-icon" src="../../assets/icon.png" alt=""><bdi>Sabeely</bdi></a>
+        <nav aria-label="Sabeely"><a href="index.html" aria-current="page">Поддержка</a><a href="../privacy/index.html">Конфиденциальность</a><a href="../terms/index.html">Условия</a></nav>
+        <nav class="languages" dir="ltr" aria-label="Язык"><a href="../../support/index.html" lang="en" hreflang="en" aria-label="English">EN</a><a href="index.html" lang="ru" hreflang="ru" aria-label="Русский" aria-current="page">RU</a><a href="../../ar/support/index.html" lang="ar" hreflang="ar" aria-label="العربية">عربي</a></nav>
+      </header>
+      <main id="ru/support/content" tabindex="-1">
+        <div class="hero help"><div><h1>Чем помочь?</h1><label class="search"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.7" cy="10.7" r="6.7"/><path d="m16 16 5 5"/></svg>
+            <input type="search" autocomplete="off" placeholder="Найти тему или вопрос" aria-label="Найти тему или вопрос"></label></div></div>
+        <div class="columns"><div class="faqs"><h2>Частые вопросы</h2><details><summary>Как распланировать день?</summary><p>Откройте «Календарь» → «День» и добавьте задачу. Кнопка вверху переключает виды «Список» и «Наглядный». Чтобы увидеть больше дат, выберите неделю, месяц или год.</p></details><details><summary>Как вернуть вкладку на нижнюю панель?</summary><p>Откройте «Профиль» → «Ваши вкладки» и включите «Кухню», «Молитву» или «Прогресс». Найти функцию по названию можно в разделе «Профиль» → «Обзор».</p></details><details><summary>Как составить меню на неделю?</summary><p>Откройте «Кухня» → «Меню» → «На неделю». В разделе «Мои рецепты» выберите свои блюда или добавьте рецепт по ссылке с поддерживаемого сайта. Если рецептов ещё нет, выберите «По бюджету». Укажите число порций и приёмы пищи, нажмите «Посмотреть меню» и проверьте ингредиенты перед сохранением списка покупок.</p></details><details><summary>Где проверить цены и наличие продуктов?</summary><p>Откройте «Кухня» → «Меню» → «Цены», выберите магазин и найдите товар. Некоторые российские сети показывают цены или количество товара для самовывоза. Для других доступна ссылка на каталог. Метка на карте показывает адрес. Уточните наличие в магазине.</p></details><details><summary>Как открыть семье доступ к кухне?</summary><p>Откройте «Профиль» → «Семейный доступ» → «Поделиться Кухней с семьей». Если приглашение не сработало, нажмите «Проверка доступа» на том же экране. Проверьте, выполнен ли вход в iCloud на обоих iPhone.</p></details><details><summary>Как экспортировать данные?</summary><p>Откройте «Профиль» → «Конфиденциальность и данные» → «Экспортировать мои данные». В файле могут быть записи о сне, вложения и данные общей кухни. Выберите безопасное место для сохранения файла.</p></details><details><summary>Что записать, если возникла ошибка?</summary><p>Запишите, на что нажали, чего ожидали и что произошло. Версию приложения можно посмотреть в разделе «Профиль» → «Помощь и о приложении». Скройте личные данные на снимках экрана. Не указывайте пароли и коды входа.</p></details>
+            <p hidden class="empty" role="status">Ничего не нашлось. Сократите запрос или очистите поле.</p></div>
+          <aside><div class="guide"><h2>Знакомство с приложением</h2><p>Откройте «Профиль» → «Помощь и о приложении» и запустите обучение, чтобы освоить планировщик на iPhone.</p></div>
+          <p class="status">Поддержка в Telegram сейчас недоступна.</p></aside>
+        </div>
+      </main>
+      <footer><bdi dir="ltr">© 2026 Ali Obeid</bdi><a href="#ru/support/top">Наверх <span aria-hidden="true">↑</span></a></footer>
+    </section><script>
+const pages = [...document.querySelectorAll('.page')];
+function render() {
+  const parts = location.hash.slice(1).split('/');
+  const here = pages.find(p => p.id === parts.slice(0,2).join('/')) || pages[0];
+  pages.forEach(p => p.hidden = p !== here);
+  document.documentElement.lang = here.lang;
+  document.documentElement.dir = here.dir;
+  document.title = here.dataset.title + ' · Sabeely';
+  const target = parts.length === 3 && document.getElementById(parts.join('/'));
+  (target || here.querySelector('header')).focus({preventScroll:true});
+  if(target) target.scrollIntoView(); else window.scrollTo(0,0);
+}
+window.addEventListener('hashchange', render);
+render();
+function normalize(text) {
+  return text.toLowerCase().replaceAll('ё','е').normalize('NFD').replace(/\p{M}/gu,'');
+}
+document.querySelectorAll('input[type=search]').forEach(input => {
+  const area = input.closest('main');
+  const rows = [...area.querySelectorAll('details')];
+  input.addEventListener('input', () => {
+    const words = normalize(input.value).trim().split(/\s+/);
+    rows.forEach(row => row.hidden = !words.every(w => normalize(row.textContent).includes(w)));
+    area.querySelector('.empty').hidden = rows.some(row => !row.hidden);
+  });
+});
+</script></body></html>

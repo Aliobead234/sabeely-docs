@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' 'self' file:; img-src 'self' data: file:; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Support · Sabeely</title><link rel="stylesheet" href="../assets/site.css"></head><body><section class="page" id="en/support" lang="en" dir="ltr" data-title="Support">
+      <a class="skip" href="#en/support/content">Skip to content</a>
+      <header id="en/support/top" tabindex="-1">
+        <a class="brand" href="index.html"><img class="app-icon" src="../assets/icon.png" alt=""><bdi>Sabeely</bdi></a>
+        <nav aria-label="Sabeely"><a href="index.html" aria-current="page">Support</a><a href="../privacy/index.html">Privacy Policy</a><a href="../terms/index.html">Terms of Use</a></nav>
+        <nav class="languages" dir="ltr" aria-label="Language"><a href="index.html" lang="en" hreflang="en" aria-label="English" aria-current="page">EN</a><a href="../ru/support/index.html" lang="ru" hreflang="ru" aria-label="Русский">RU</a><a href="../ar/support/index.html" lang="ar" hreflang="ar" aria-label="العربية">عربي</a></nav>
+      </header>
+      <main id="en/support/content" tabindex="-1">
+        <div class="hero help"><div><h1>How can we help?</h1><label class="search"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.7" cy="10.7" r="6.7"/><path d="m16 16 5 5"/></svg>
+            <input type="search" autocomplete="off" placeholder="Search for a topic or question" aria-label="Search for a topic or question"></label></div></div>
+        <div class="columns"><div class="faqs"><h2>Common questions</h2><details><summary>How do I plan my day?</summary><p>Open Calendar → Day and tap Add task. Use the layout button at the top to switch between Agenda and Visual. Choose Week, Month or Year to see more dates.</p></details><details><summary>Where can I find a missing tab?</summary><p>Open Profile → Your tabs and turn on Kitchen, Prayer or Progress. To look up a feature by name, use Profile → Explore.</p></details><details><summary>How do I make a weekly meal plan?</summary><p>Open Kitchen → Menu → Plan week. Choose My recipes to use your saved recipes or import a recipe from a supported link. To start without recipes, choose By budget. Set the number of servings and meal times, then tap Preview week. Check the ingredients before saving your shopping list.</p></details><details><summary>Can I check prices and stock nearby?</summary><p>Open Kitchen → Menu → Prices, choose a store and search for a product. Some Russian retailers show prices or pickup quantities. Others offer a link to their catalogue. A map pin shows a location only. Confirm availability with the store.</p></details><details><summary>How do I share the Kitchen with family?</summary><p>Open Profile → Family sharing → Share Kitchen with family. If the invitation fails, tap Check sharing on that screen. Check that both iPhones are signed in to iCloud.</p></details><details><summary>How do I export my data?</summary><p>Open Profile → Privacy and data → Export my data. The file can include your sleep records, attachments and shared Kitchen data. Choose a private destination in the share sheet.</p></details><details><summary>What should I record if something goes wrong?</summary><p>Note what you tapped, what you expected and what happened. Find the app version in Profile → Help and about. Hide private details in screenshots and leave out passwords and sign-in codes.</p></details>
+            <p hidden class="empty" role="status">No matching questions. Try a shorter search or clear the field.</p></div>
+          <aside><div class="guide"><h2>Take a guided tour</h2><p>Open Profile → Help and about → Guided tour to walk through the planner on your iPhone.</p></div>
+          <p class="status">Telegram support is currently unavailable.</p></aside>
+        </div>
+      </main>
+      <footer><bdi dir="ltr">© 2026 Ali Obeid</bdi><a href="#en/support/top">Back to top <span aria-hidden="true">↑</span></a></footer>
+    </section><script>
+const pages = [...document.querySelectorAll('.page')];
+function render() {
+  const parts = location.hash.slice(1).split('/');
+  const here = pages.find(p => p.id === parts.slice(0,2).join('/')) || pages[0];
+  pages.forEach(p => p.hidden = p !== here);
+  document.documentElement.lang = here.lang;
+  document.documentElement.dir = here.dir;
+  document.title = here.dataset.title + ' · Sabeely';
+  const target = parts.length === 3 && document.getElementById(parts.join('/'));
+  (target || here.querySelector('header')).focus({preventScroll:true});
+  if(target) target.scrollIntoView(); else window.scrollTo(0,0);
+}
+window.addEventListener('hashchange', render);
+render();
+function normalize(text) {
+  return text.toLowerCase().replaceAll('ё','е').normalize('NFD').replace(/\p{M}/gu,'');
+}
+document.querySelectorAll('input[type=search]').forEach(input => {
+  const area = input.closest('main');
+  const rows = [...area.querySelectorAll('details')];
+  input.addEventListener('input', () => {
+    const words = normalize(input.value).trim().split(/\s+/);
+    rows.forEach(row => row.hidden = !words.every(w => normalize(row.textContent).includes(w)));
+    area.querySelector('.empty').hidden = rows.some(row => !row.hidden);
+  });
+});
+</script></body></html>
